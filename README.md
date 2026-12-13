@@ -38,15 +38,20 @@ thành công thư mục env ).
 7. Cài đặt thư viện pandas để xử lý dữ liệu dạng bảng, phân tích dữ liệu và thao tác với DataFrame: pip install pandas
 
 Chú thích:
-1. Môi trường "env" nên chọn vào chung thư mục lưu file code
-2. Ảnh sẽ được lưu vào file tổng của Visual Studio Code
-3. Chạy các biểu đồ sẽ tốn thời gian (nếu chạy file run_all_experiments.py sẽ lâu hơn)
-4. Các bảng theo yêu cầu sẽ hiện lên phần "terminal" khi thực hiện chạy code mô phỏng
-5. Kiểm tra các thư viện đã cài: python -m pip list
-6. Xác nhận môi trường hiện tại hoạt động bình thường: 
+ Môi trường "env" nên chọn vào chung thư mục lưu file code
+
+Các bảng theo yêu cầu sẽ hiện lên phần "terminal" khi thực hiện chạy code mô phỏng
+
+Kiểm tra các thư viện đã cài: python -m pip list
+
+Xác nhận môi trường hiện tại hoạt động bình thường: 
 python -c "import numpy, scipy, matplotlib, pyldpc; print('Tất cả các thư viện cần thiết đã được tải thành công)"
 
-7. Vấn đề về thư mục"script run_all_experiments"
+Các thao tác thực hiện mô phỏng sẽ được lưu vào file tên "pycache" (file ghi nhớ tự động)
+Xóa file pycache sẽ xóa toàn bộ lịch sự, có thể tùy ý xóa hoặc restore dữ liệu đã xóa
+Tạo file mới sẽ có trạng thái "empty", chưa từng ghi nhận các thao tác thực hiện mô phỏng
+
+Vấn đề về thư mục"script run_all_experiments"
 - Không khuyến khích chạy file script run_all_experiments
 (
 	1. Thời gian để phần mềm thực thi mô phỏng khoảng 15-30 phút hoặc hơn thế nữa
