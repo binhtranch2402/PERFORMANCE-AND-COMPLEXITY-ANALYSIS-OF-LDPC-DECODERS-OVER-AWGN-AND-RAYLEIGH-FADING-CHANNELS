@@ -20,8 +20,11 @@ pip install pandas
 
 (
 Nếu xuất hiện lỗi trong quá trình cài đặt, hãy thử lệnh khác:
+
 pip install --no-build-isolation pyldpc
+
 pip install numpy setup tools matplotlib
+
 pip install setuptools matplotlib
 )
 
