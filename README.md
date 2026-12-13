@@ -72,14 +72,14 @@ Vấn đề về thư mục"script run_all_experiments"
 )
 
 - Nên chạy từng file riêng lẽ, step by step từng giai đoạn.
-- 
+  
 -Outputs: gồm các biểu đồ của kết quả mô phỏng của các giai đoạn, có 2 cách để truy cập:
-	a. Đường dẫn file: Microsoft VS Code > outputs
 
+a. Đường dẫn file: Microsoft VS Code > outputs
 
 Chú thích: Microsoft VS Code: Nơi đặt nguồn dữ liệu phần mềm Visual Studio Code
 
-	b. Nếu chạy File "script run_all_experiments", outputs nằm trực tiếp trong thư mục cùng tên
+b. Nếu chạy File "script run_all_experiments", outputs nằm trực tiếp trong thư mục cùng tên
 	
 -Lưu ý: nếu muốn liên kết với những dữ liệu trong file "outputs" với phần mềm mô phỏng, hãy chú ý tên của các hình ảnh.
 
