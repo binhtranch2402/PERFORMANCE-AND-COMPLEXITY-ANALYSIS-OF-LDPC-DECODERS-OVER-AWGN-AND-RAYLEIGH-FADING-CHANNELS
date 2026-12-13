@@ -57,7 +57,9 @@ Xác nhận môi trường hiện tại hoạt động bình thường:
 python -c "import numpy, scipy, matplotlib, pyldpc; print('Tất cả các thư viện cần thiết đã được tải thành công)"
 
 Các thao tác thực hiện mô phỏng sẽ được lưu vào file tên "pycache" (file ghi nhớ tự động)
+
 Xóa file pycache sẽ xóa toàn bộ lịch sự, có thể tùy ý xóa hoặc restore dữ liệu đã xóa
+
 Tạo file mới sẽ có trạng thái "empty", chưa từng ghi nhận các thao tác thực hiện mô phỏng
 
 Vấn đề về thư mục"script run_all_experiments"
