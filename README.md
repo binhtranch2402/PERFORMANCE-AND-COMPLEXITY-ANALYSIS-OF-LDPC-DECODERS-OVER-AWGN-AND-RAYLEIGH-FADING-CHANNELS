@@ -2,12 +2,17 @@ READ ME
 Recommended for Visual Studio Code
 
 Toàn bộ đoạn code cài đặt pyldpc:
-\n
+
 python -m venv env
+
 .\env\Scripts\Activate.ps1
+
 pip install numpy scipy matplotlib setuptools pyldpc
+
 pip install pyldpc
+
 pip install scikit-commpy
+
 pip install pandas
 
 (pip install --upgrade pyldpc)
